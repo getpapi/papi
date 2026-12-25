@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.getpapi/papi -->
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-getpapi-papi-59bab2be/badge.svg)](https://www.tensorblock.co/mcp/servers/github-getpapi-papi-59bab2be)
+
 [![npm @papi-ai/server](https://img.shields.io/npm/v/%40papi-ai%2Fserver?label=%40papi-ai%2Fserver&color=5a4b8a)](https://www.npmjs.com/package/@papi-ai/server)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.getpapi%2Fpapi-5a4b8a)](https://registry.modelcontextprotocol.io/?search=io.github.getpapi%2Fpapi)
 [![Cycles shipped](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgetpapi.ai%2Fapi%2Fstats&query=%24.totalCycles&label=cycles%20shipped&color=5a4b8a&cacheSeconds=3600)](https://getpapi.ai/changelog)
